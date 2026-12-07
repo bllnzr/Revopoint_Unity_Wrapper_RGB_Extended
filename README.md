@@ -46,7 +46,7 @@ Copy **both** into your Unity project's:
 
 `Assets\Plugins\x86_64\`
 
-Do not leave the old `RevopointDepthPlugin.dll` elsewhere under `Assets`, otherwise Unity may load the wrong copy and make the whole exercise needlessly theatrical.
+
 
 ## Unity
 
