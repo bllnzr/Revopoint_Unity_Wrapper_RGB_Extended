@@ -50,9 +50,9 @@ Do not leave the old `RevopointDepthPlugin.dll` elsewhere under `Assets`, otherw
 
 ## Unity
 
-Replace your old `RevopointDepthDevice.cs` with the version in `Unity\`.
 
-The component now exposes:
+
+The component exposes:
 
 - `depthTexture` (`R16`)
 - `rgbTexture` (`RGB24`)
@@ -80,6 +80,4 @@ The optional `RevopointRGBPreview.cs` can display the live RGB texture on a UI `
 
 The vendor SDK defines both `CAMERA_MINI_NO_RGB` and `CAMERA_MINI_NORMAL`. The software therefore cannot manufacture RGB on a hardware variant that does not expose an RGB sensor/stream. `rgbAvailable` is the runtime check that matters.
 
-## Registration
 
-The wrapper exposes the SDK's depth-to-RGB rigid transform plus separate camera intrinsics. That is enough information to project a depth-camera 3D point into RGB image coordinates later. The translation values are passed through exactly as supplied by the vendor SDK; do not silently assume Unity metres without verifying the SDK/device units in your geometry path.
